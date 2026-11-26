@@ -1,0 +1,318 @@
+\documentclass[letterpaper,11pt]{article}
+
+\usepackage{latexsym}
+\usepackage[empty]{fullpage}
+\usepackage{titlesec}
+\usepackage{marvosym}
+\usepackage[usenames,dvipsnames]{color}
+\usepackage{verbatim}
+\usepackage{enumitem}
+\usepackage[hidelinks]{hyperref}
+\usepackage{fancyhdr}
+\usepackage{babel}
+\babelprovide[import, main]{indonesian}
+\usepackage{tabularx}
+\usepackage{hyphenat}
+\usepackage{fontawesome}
+\input{glyphtounicode}
+
+\InputIfFileExists{secrets.tex}{}{
+    \newcommand{\phone}{(555) 555-5555}
+    \newcommand{\displayphone}{5555555555}
+    \newcommand{\email}{email@example.com}
+  }
+
+%---------- FONT OPTIONS ----------
+% sans-serif
+% \usepackage[sfdefault]{FiraSans}
+% \usepackage[sfdefault]{roboto}
+% \usepackage[sfdefault]{noto-sans}
+% \usepackage[default]{sourcesanspro}
+
+% serif
+% \usepackage{CormorantGaramond}
+% \usepackage{charter}
+
+
+\pagestyle{fancy}
+\fancyhf{} % clear all header and footer fields
+\fancyfoot{}
+\renewcommand{\headrulewidth}{0pt}
+\renewcommand{\footrulewidth}{0pt}
+
+% Adjust margins
+\addtolength{\oddsidemargin}{-0.5in}
+\addtolength{\evensidemargin}{-0.5in}
+\addtolength{\textwidth}{1in}
+\addtolength{\topmargin}{-.5in}
+\addtolength{\textheight}{1.0in}
+
+\urlstyle{same}
+
+\raggedbottom
+\raggedright
+\setlength{\tabcolsep}{0in}
+
+% Sections formatting
+\titleformat{\section}{
+  \vspace{-4pt}\scshape\raggedright\large
+}{}{0em}{}[\color{black}\titlerule \vspace{-5pt}]
+
+\pdfgentounicode=1
+
+% Custom commands
+\newcommand{\resumeItem}[1]{
+  \item\small{
+    {#1 \vspace{-2pt}}
+  }
+}
+
+
+\newcommand{\resumeSubheading}[4]{
+  \vspace{-2pt}\item
+    \begin{tabular*}{0.97\textwidth}[t]{l@{\extracolsep{\fill}}r}
+      \textbf{#1} & #2 \\
+      \textit{\small#3} & \textit{\small #4} \\
+    \end{tabular*}\vspace{-7pt}
+}
+
+
+\newcommand{\resumeSubSubheading}[2]{
+    \vspace{-2pt}\item
+    \begin{tabular*}{0.97\textwidth}{l@{\extracolsep{\fill}}r}
+      \textit{\small#1} & \textit{\small #2} \\
+    \end{tabular*}\vspace{-7pt}
+}
+
+
+\newcommand{\resumeEducationHeading}[6]{
+  \vspace{-2pt}\item
+    \begin{tabular*}{0.97\textwidth}[t]{l@{\extracolsep{\fill}}r}
+      \textbf{#1} & #2 \\
+      \textit{\small#3} & \textit{\small #4} \\
+      \textit{\small#5} & \textit{\small #6} \\
+    \end{tabular*}\vspace{-5pt}
+}
+
+
+\newcommand{\resumeProjectHeading}[2]{
+    \vspace{-2pt}\item
+    \begin{tabular*}{0.97\textwidth}{l@{\extracolsep{\fill}}r}
+      \small#1 & #2 \\
+    \end{tabular*}\vspace{-7pt}
+}
+
+
+\newcommand{\resumeOrganizationHeading}[4]{
+  \vspace{-2pt}\item
+    \begin{tabular*}{0.97\textwidth}[t]{l@{\extracolsep{\fill}}r}
+      \textbf{#1} & \textit{\small #2} \\
+      \textit{\small#3}
+    \end{tabular*}\vspace{-7pt}
+}
+
+\newcommand{\resumePublicationHeading}[4]{
+  \vspace{-2pt}\item
+    \begin{tabular*}{0.97\textwidth}[t]{p{0.82\textwidth}@{\extracolsep{\fill}}r}
+      \textbf{#1} & \textit{\small #2} \\
+      \multicolumn{2}{p{0.97\textwidth}}{\textit{\small#3}} \\
+      \multicolumn{2}{p{0.97\textwidth}}{{\small#4}}
+    \end{tabular*}\vspace{-5pt}
+}
+
+\newcommand{\resumeSubItem}[1]{\resumeItem{#1}\vspace{-4pt}}
+
+\renewcommand\labelitemii{$\vcenter{\hbox{\tiny$\bullet$}}$}
+
+\newcommand{\resumeSubHeadingListStart}{\begin{itemize}[leftmargin=0.15in, label={}]}
+\newcommand{\resumeSubHeadingListEnd}{\end{itemize}}
+\newcommand{\resumeItemListStart}{\begin{itemize}}
+\newcommand{\resumeItemListEnd}{\end{itemize}\vspace{-5pt}}
+
+\begin{document}
+
+%---------- HEADING ----------
+\begin{center}
+    \textbf{\Huge \scshape Fawwaz Abrial Saffa} \\ \vspace{3pt}
+    \small
+    \faMobile \hspace{.5pt} \href{tel:\phone}\displayphone\
+    $|$
+    \faAt \hspace{.5pt} \href{mailto:\email}\email\
+    $|$
+    \faLinkedinSquare \hspace{.5pt} \href{https://www.linkedin.com/in/fawwazsaffa}{@fawwazsaffa}
+    $|$
+    \faGithub \hspace{.5pt} \href{https://github.com/fawwazabrials}{@fawwazabrials}
+    % $|$
+    % \faGlobe \hspace{.5pt} \href{https://fawwazabrials.github.io}{Portofolio}
+\end{center}
+
+
+%----------- WORK EXPERIENCE -----------
+\section{Pengalaman Kerja}
+    \vspace{3pt}
+    \resumeSubHeadingListStart
+        \resumeSubheading
+            {PT Sharing Vision Indonesia}{Jakarta, Indonesia}
+            {QA Automation Engineer}{Sep 2026 \textbf{--} Sekarang}
+            \resumeItemListStart
+                \resumeItem{Mengotomatisasi 390+ \textit{test case end-to-end} pada 25+ fitur aplikasi \textit{mobile agent banking} Bank Rakyat Indonesia (BRI) dalam 5 minggu menggunakan platform otomasi pengujian berbantuan AI.}
+                \resumeItem{Menerjemahkan spesifikasi SIT/UAT menjadi skrip pengujian yang mencakup transaksi, validasi formulir, dan kode respons \textit{backend}, serta menambahkan \textit{guard} dan logika \textit{retry} untuk menstabilkan eksekusi di lingkungan bersama.}
+            \resumeItemListEnd
+
+        \resumeSubheading
+            {PT Fungsitama Cipta Teknologi}{Jakarta, Indonesia (\textit{Remote})}
+            {Full-stack Developer}{Sep 2025 \textbf{--} Des 2025, Kontrak}
+            \resumeItemListStart
+                \resumeItem{Membangun API web dan \textit{mobile} untuk sistem ERP menggunakan Next.js, menghadirkan modul SDM (penjadwalan, ketidakhadiran, struktur organisasi) untuk sistem berskala nasional.}
+                \resumeItem{Mengoptimalkan \textit{query} dan \textit{join} SQL sehingga waktu muat sistem berkurang 20\%.}
+            \resumeItemListEnd
+
+        \resumeSubheading
+            {Kelompok Keilmuan RPLP STEI ITB}{Bandung, Indonesia}
+            {Asisten Peneliti}{Sep 2025 \textbf{--} Sekarang, Paruh waktu}
+            \resumeItemListStart
+                \resumeItem{Memimpin riset dan eksperimen \textit{end-to-end} tentang integrasi LLM untuk evaluasi pemrograman otomatis, merancang \textit{pipeline prompt}, dan melakukan \textit{benchmarking} akurasi penilaian AI terhadap penilaian manusia.}
+                \resumeItem{Menjadi salah satu penulis publikasi riset yang membahas keandalan model, kasus-kasus tepi (\textit{edge cases}), dan skalabilitas sistem penilaian berbantuan AI dalam kurikulum ilmu komputer.}
+            \resumeItemListEnd
+
+        \resumeSubheading
+            {Laboratorium Metaverse STEI ITB}{Bandung, Indonesia}
+            {Asisten Laboratorium}{Sep 2025 \textbf{--} Sekarang, Paruh waktu}
+            \resumeItemListStart
+                \resumeItem{Memperkenalkan VR, AR, dan XR kepada masyarakat umum melalui \textit{workshop} (GDJABARxITBxAgate) dan demonstrasi interaktif (Toyota Goes to ITB, PRIMA ITB, dan ITB CEO Summit 2025). Mengembangkan proyek-proyek STEI ITB terkait VR.}
+            \resumeItemListEnd
+
+        \resumeSubheading
+            {PT Bank Jago Tbk}{Jakarta, Indonesia}
+            {IT Security Intern}{Jul 2024 \textbf{--} Sep 2024, Magang}
+            \resumeItemListStart
+                \resumeItem{Mendukung operasional IAM pada 40+ aplikasi internal, mencakup \textit{User Access Review} dan PAM.}
+                \resumeItem{Mengotomatisasi alur kerja \textit{access review} dengan Google Apps Script sehingga efisiensi peninjauan meningkat 80\% dan kepatuhan (\textit{compliance}) semakin kuat.}
+            \resumeItemListEnd
+
+        \resumeSubheading
+            {Laboratorium Pemrograman STEI ITB}{Bandung, Indonesia}
+            {Asisten Laboratorium}{Feb 2023 \textbf{--} Jun 2025, Paruh waktu}
+            \resumeItemListStart
+                \resumeItem{Asisten Praktikum \& Ketua Tim untuk mata kuliah inti informatika (Dasar Pemrograman, Pemrograman Berorientasi Objek, Algoritma \& Struktur Data), membimbing 700+ mahasiswa dalam praktikum dan tugas besar; memberikan bimbingan langsung tentang konsep dasar pemrograman untuk meningkatkan pemahaman dan performa mahasiswa.}
+                \resumeItem{Memimpin tim beranggotakan 5 orang, menstandarkan alur kerja evaluasi, dan mempercepat waktu respons sebesar 25\% melalui koordinasi dan perancangan proses yang lebih baik.}
+            \resumeItemListEnd
+
+    \resumeSubHeadingListEnd
+
+
+%----------- EDUCATION -----------
+\section{Pendidikan}
+    \vspace{3pt}
+    \resumeSubHeadingListStart
+        \resumeSubheading
+            {Institut Teknologi Bandung}{Bandung, Indonesia}
+            {Magister Informatika;                                       \textbf{IPK: 3,75/4,00}}{2025 \textbf{--} 2026}
+            \resumeSubHeadingListStart
+            \small{\item{
+                \textbf{Tesis:} Pengembangan TraceGrade: Kakas Penilaian Kode Sumber Berlandaskan Keterlacakan Kebutuhan Perangkat Lunak pada Tugas Pemrograman Berbasis \textit{Large Language Model}.}}
+            \resumeSubHeadingListEnd
+
+        \vspace{.2pt}
+
+        \resumeSubheading
+            {Institut Teknologi Bandung}{Bandung, Indonesia}
+            {Sarjana Sistem dan Teknologi Informasi;                     \textbf{IPK: 3,68/4,00}}{2021 \textbf{--} 2025}
+            \resumeSubHeadingListStart
+            \small{\item{
+                \textbf{Tugas Akhir:} Perancangan dan Implementasi Modul \textit{Grader} dalam Pengembangan Sistem \textit{Code Autograder}.}}
+            \resumeSubHeadingListEnd
+
+    \resumeSubHeadingListEnd
+
+
+%----------- SKILLS -----------
+\section{Keahlian}
+  \vspace{2pt}
+  \resumeSubHeadingListStart
+    \small{\item{
+        \textbf{Bahasa Pemrograman:}{ Python, TypeScript, SQL, HTML, Golang, C, C++, Java} \\ \vspace{1pt}
+        \textbf{Teknologi:}{ FastAPI, Flutter, React.js, Next.js, Vite, React Native, Expo, Tailwind CSS, Express, Hono, Prisma ORM, Drizzle, Docker, Kubernetes, RabbitMQ, Redis, MySQL, PostgreSQL, Firebase, Supabase, Google Cloud Platform, Playwright, Selenium, OpenAPI, Zod, OAuth} \\ \vspace{1pt}
+    }}
+  \resumeSubHeadingListEnd
+
+\section{Bahasa}
+  \vspace{2pt}
+  \resumeSubHeadingListStart
+    \small{\item{
+        \textbf{Bahasa Indonesia}{ (Penutur asli)} $\bullet$
+        \textbf{Bahasa Inggris}{ (Kemampuan profesional penuh; TOEFL ITP: 620)} \\ \vspace{1pt}
+    }}
+  \resumeSubHeadingListEnd
+
+
+%----------- PROJECTS -----------
+\section{Proyek}
+    \vspace{3pt}
+    \resumeSubHeadingListStart
+
+    \resumeProjectHeading
+        {\textbf{Arkavidia 10} $|$ 
+        \emph{\href{https://arkavidia.com/}{\color{blue}https://arkavidia.com}} $|$ 
+        Teknologi: Hono, Drizzle, Open API, Zod, oAuth, DigitalOcean, Kubernetes}{}
+        \resumeItemListStart
+            \resumeItem{Memimpin tim beranggotakan 32 orang dalam membangun situs web utama Arkavidia 9.0, mencakup \textit{front-end}, \textit{back-end}, dan infrastruktur. Bertanggung jawab sebagai satu-satunya \textit{infrastructure engineer} dan \textit{lead backend engineer} (dari 2 orang).}
+            \resumeItem{Melayani 5000+ pengguna terdaftar dengan lalu lintas harian mencapai 500.}
+        \resumeItemListEnd
+
+    \resumeProjectHeading
+        {\textbf{HMIF App Backend} $|$ 
+        \emph{\href{https://app.hmif.dev/}{\color{blue}https://app.hmif.dev}} $-$ \emph{\href{https://github.com/hmif-itb/hmif-app-be}{\color{blue}GitHub}} $|$ 
+        Teknologi: Hono, Drizzle, Open API, Zod, oAuth}{}
+        \resumeItemListStart
+            \resumeItem{REST API untuk aplikasi PWA internal Himpunan Mahasiswa Informatika. Berperan sebagai ketua pengembang \textit{backend} dalam tim beranggotakan 6 orang.}
+            \resumeItem{Digunakan oleh 200+ pengguna aktif setiap bulan untuk mengakses informasi dan kegiatan organisasi.}
+        \resumeItemListEnd
+
+    \resumeProjectHeading
+        {\textbf{Juragan Properti} $|$ 
+        Teknologi: Selenium, Flaresolverr, React, Next.js, Typescript}{}
+        \resumeItemListStart
+            \resumeItem{Situs web untuk memprediksi nilai properti di Indonesia berdasarkan karakteristik geolokasi, spasial, dan fasilitas. Dikerjakan sebagai bagian dari studi riset yang dipublikasikan di \href{https://www.emeraldgrouppublishing.com/journal/ijhma}{IJHMA}.}
+        \resumeItemListEnd
+
+    \resumeProjectHeading
+        {\textbf{Ceruvia} $|$ 
+        \emph{Aplikasi internal} $-$ \emph{\href{https://github.com/Ceruvia/grader}{\color{blue}GitHub}} $|$ 
+        Teknologi: Go, Distributed Processing, GCP, Kubernetes}{}
+        \resumeItemListStart
+            \resumeItem{Aplikasi web untuk memenuhi kebutuhan STEI ITB akan penilaian otomatis tugas pemrograman mahasiswa sebagai bagian dari tugas akhir sarjana saya. Bertanggung jawab atas \textit{backend grader} yang berfungsi sebagai pengeksekusi kode di lingkungan \textit{sandbox} dan mengembalikan hasil penilaian; juga bertanggung jawab atas \textit{deployment} dan penskalaan sistem.}
+            \resumeItem{Digunakan oleh 500+ mahasiswa setiap minggu di setiap semester.}
+        \resumeItemListEnd
+
+    \resumeProjectHeading
+        {\textbf{ITB Document Generator} $|$ 
+        \emph{Aplikasi internal} $|$ 
+        Teknologi: FastAPI, Jinja, Distributed Processing}{}
+        \resumeItemListStart
+            \resumeItem{Mengembangkan sistem terdistribusi dengan FastAPI dan Celery untuk memproses dokumen akademik mahasiswa ITB.}
+            \resumeItem{Terintegrasi dengan sistem akademik utama ITB (SIX ITB) dan digunakan setiap tahun oleh 5000+ mahasiswa.}
+        \resumeItemListEnd
+
+    \resumeProjectHeading
+        {\textbf{TwitterFetch} $|$ 
+        \emph{\href{https://github.com/fawwazabrials/TwitterFetch}{\color{blue}https://github.com/fawwazabrials/TwitterFetch}} $|$ 
+        Teknologi: Python, Selenium, Playwright}{}
+        \resumeItemListStart
+            \resumeItem{Modul Python untuk mengambil data \textit{tweet} menggunakan API Twitter hasil \textit{reverse engineering} dengan Playwright.}
+            \resumeItem{Digunakan dalam proyek pemantauan media untuk \emph{BPK RI}, \emph{Pertamina}, \emph{Kementerian Luar Negeri RI}, dan \emph{Kementerian Perhubungan RI}.}
+        \resumeItemListEnd
+
+    \resumeSubHeadingListEnd
+
+\section{Publikasi}
+    \vspace{3pt}
+    \resumeSubHeadingListStart
+        \resumePublicationHeading
+            {Integrating Multi-Source Data and Explainable AI for Housing Market Analysis in Indonesia | \href{https://doi.org/10.1108/IJHMA-01-2026-0006}{\color{blue}10.1108/IJHMA-01-2026-0006}}
+            {Mar 2026}
+            {Ivan Aldy Ganesen, Muhamad Farhan Syakir, Fawwaz Abrial Saffa, Ayu Purwarianti dan Nugraha Priya Utama}
+            {International Journal of Housing Markets and Analysis (IJHMA), Emerald Publishing}
+    \resumeSubHeadingListEnd
+
+\end{document}
