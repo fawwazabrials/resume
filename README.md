@@ -8,4 +8,5 @@ Heavily adapted from [@arasgungore](https://github.com/arasgungore) resume templ
 
 ```makefile
 make pdf FILENAME=resumename
+make pdf SRC=shortresume.tex FILENAME=shortresumename
 ```
